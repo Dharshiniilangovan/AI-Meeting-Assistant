@@ -1,0 +1,22 @@
+# --- Core Orchestration ---
+langgraph>=1.0.0
+langchain>=0.1.10
+langchain-core>=0.1.30
+
+# --- Local LLM & Structuring ---
+langchain-community>=0.0.25
+pydantic>=2.0.0
+
+# --- Speech-to-Text ---
+faster-whisper>=1.2.1
+
+# --- Storage / Vector DB ---
+chromadb>=0.4.22
+
+# --- API Layer ---
+fastapi>=0.109.0
+uvicorn>=0.27.0
+
+# --- Evaluation Harness ---
+deepeval>=0.21.0
+pytest>=8.0.0

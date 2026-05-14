@@ -1,0 +1,15 @@
+SPEECH-TO-TEXT METRICS:
+Word Error Rate (WER):      28.82%
+Character Error Rate (CER): 16.89%
+Status: NEEDS IMPROVEMENT (Whisper struggled with accents or audio quality)
+
+SUMMARIZATION METRICS (ROUGE):
+ROUGE-1 (Single Words):  26.29% overlap
+ROUGE-2 (Word Pairs):    4.60% overlap
+ROUGE-L (Sentence Flow): 14.86% overlap
+
+SEMANTIC MEANING (BERTScore):
+Semantic Precision: 80.50%
+Semantic Recall:    83.03%
+Semantic F1-Score:  81.75%
+Status: GOOD (Qwen got the main points across)
